@@ -2,7 +2,7 @@
 ## Linear Regression Analysis
 
 **Client:** South African Medical Aid Scheme  
-**Student:** Kamogelo Motau (ST10500865)
+**Student:** Kamogelo Motau
 **Date:** March 18, 2026
 
 ---
